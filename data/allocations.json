@@ -1,0 +1,57 @@
+[
+  {
+    "roommate1_id": 2,
+    "roommate1_name": "Charlie",
+    "roommate1_cgpa": 9.5,
+    "roommate2_id": 7,
+    "roommate2_name": "Henry",
+    "roommate2_cgpa": 8.6,
+    "room_number": "A103",
+    "room_id": 2,
+    "pair_max_cgpa": 9.5
+  },
+  {
+    "roommate1_id": 1,
+    "roommate1_name": "Bob",
+    "roommate1_cgpa": 8.9,
+    "roommate2_id": 6,
+    "roommate2_name": "Grace",
+    "roommate2_cgpa": 9.3,
+    "room_number": "A102",
+    "room_id": 1,
+    "pair_max_cgpa": 9.3
+  },
+  {
+    "roommate1_id": 0,
+    "roommate1_name": "Alice",
+    "roommate1_cgpa": 9.2,
+    "roommate2_id": 5,
+    "roommate2_name": "Frank",
+    "roommate2_cgpa": 8.8,
+    "room_number": "A101",
+    "room_id": 0,
+    "pair_max_cgpa": 9.2
+  },
+  {
+    "roommate1_id": 3,
+    "roommate1_name": "Diana",
+    "roommate1_cgpa": 8.7,
+    "roommate2_id": 8,
+    "roommate2_name": "Ivy",
+    "roommate2_cgpa": 9.1,
+    "room_number": "B201",
+    "room_id": 3,
+    "pair_max_cgpa": 9.1
+  },
+  {
+    "roommate1_id": 4,
+    "roommate1_name": "Eve",
+    "roommate1_cgpa": 9.0,
+    "roommate2_id": 9,
+    "roommate2_name": "Jack",
+    "roommate2_cgpa": 8.5,
+    "room_number": "B202",
+    "room_id": 4,
+    "pair_max_cgpa": 9.0
+  }
+]
